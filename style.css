@@ -493,6 +493,96 @@ p {
   text-decoration: none;
 }
 
+.spots-section {
+  padding-block: 4px 95px;
+}
+
+.spots-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.spot-card {
+  min-height: 255px;
+  padding: 22px 21px 18px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  background: #fffefa;
+  box-shadow: 0 10px 24px rgb(46 48 36 / 4%);
+}
+
+.spot-number {
+  color: #888980;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.spot-type {
+  margin-top: 15px;
+  color: var(--orange);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+}
+
+.spot-card h3 {
+  margin: 7px 0 10px;
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+
+.spot-card > p:not(.spot-address) {
+  margin: 0;
+  color: #71766e;
+  font-size: 10px;
+  letter-spacing: 0.025em;
+  line-height: 1.9;
+}
+
+.spot-address {
+  margin: 12px 0 0;
+  color: #71766e;
+  font-size: 9px;
+  letter-spacing: 0.04em;
+}
+
+.spot-links {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+}
+
+.spot-links a {
+  color: var(--green);
+  font-size: 9px;
+  letter-spacing: 0.025em;
+  text-decoration: none;
+}
+
+.spot-links a:hover {
+  color: var(--orange);
+}
+
+.spot-links span {
+  color: var(--orange);
+}
+
+.spots-note {
+  margin: 12px 0 0;
+  color: #898b82;
+  font-size: 8px;
+  line-height: 1.7;
+  text-align: right;
+}
+
 .taste-section {
   padding-block: 23px 105px;
 }
@@ -1041,6 +1131,22 @@ p {
     padding-inline: 22px;
   }
 
+  .spots-grid {
+    gap: 12px;
+  }
+
+  .spot-card {
+    padding-inline: 15px;
+  }
+
+  .spot-card h3 {
+    font-size: 14px;
+  }
+
+  .spot-links {
+    flex-direction: column;
+  }
+
   .taste-grid {
     gap: 13px;
   }
@@ -1245,6 +1351,33 @@ p {
 
   .map-details {
     gap: 7px;
+  }
+
+  .spots-section {
+    padding-block: 0 66px;
+  }
+
+  .spots-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .spot-card {
+    min-height: 0;
+    padding: 19px;
+  }
+
+  .spot-card h3 {
+    font-size: 16px;
+  }
+
+  .spot-links {
+    flex-direction: row;
+    margin-top: 15px;
+  }
+
+  .spots-note {
+    text-align: left;
   }
 
   .taste-section {
